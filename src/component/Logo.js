@@ -7,7 +7,7 @@ function Logo({id,logo,name}){
     }
     return(
         <div>
-            <img onClick={clickHandler} className="h-28 w-36 cursor-pointer" src={logo} alt={name}></img>
+            <img onClick={clickHandler} className="h-28 w-36 cursor-pointer rounded-full" src={logo} alt={name}></img>
             <span className="text-lg text-yellow-200 font-semibold">
                 {
                     shows?name:""

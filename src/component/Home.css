@@ -22,7 +22,7 @@
 }
 
 .code{
-    animation: codes 10s infinite;
+    animation: codes 16s infinite;
 }
 @keyframes codes {
     0%{
@@ -30,7 +30,7 @@
         left:0;
     }
     50%{
-        bottom:40px;
+        bottom:50px;
         left:0;
     }
     100%{

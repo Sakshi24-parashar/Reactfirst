@@ -32,8 +32,8 @@ function  Home(){
 
     return(
         <div className="h-screen overflow-hidden" >
-            <div className="p-4 z-50 bg-blue-950 flex justify-between shadow-xl">
-            <h1 className="text-3xl font-bold cursor-pointer text-yellow-400 font-serif">Sakshi Parashar</h1>
+            <div className="p-4 z-50  bg-blue-950 flex justify-between shadow-xl">
+            <NavLink to='/Home'><h1 className="text-3xl font-bold cursor-pointer text-yellow-600 font-serif">Sakshi Parashar</h1></NavLink>
             <div className="flex gap-5 text-white text-lg font-semibold cursor-pointer">               
                 <NavLink to='/About' ><h2 className="hover:text-yellow-400  transition-all duration-200">About</h2></NavLink>
                 <NavLink to='/Skills'><h2 className="hover:text-yellow-400  transition-all duration-200">Skills</h2></NavLink>
@@ -44,8 +44,8 @@ function  Home(){
                 <NavLink to='/Connect'><h2 className="hover:text-yellow-400  transition-all duration-200">Connect</h2></NavLink>
             </div>
             </div>
-            <div className=" relative bg-black h-screen p-28 flex flex-col align-baseline gap-4 items-center text-5xl font-bold font-mono overflow-hidden shadow-inner">
-                <img className=' code  object-fill absolute bottom-0 left-0 ' src='https://wallpapers.com/images/hd/programming-hd-nutnj7cgiprbs1j2.jpg'></img>
+            <div className=" relative bg-[url('https://i.pinimg.com/1200x/d4/51/79/d451795800f90504f4de3188ab064361.jpg')] bg-cover h-screen p-28 flex flex-col align-baseline gap-4 items-center text-5xl font-bold font-mono overflow-hidden shadow-inner">
+                {/* <img className=' code  object-fill  absolute bottom-0 left-0 ' src='https://i.pinimg.com/1200x/d4/51/79/d451795800f90504f4de3188ab064361.jpg'></img> */}
                 {/* <h2 className="move p-2 rounded-lg bg-purple-200 border-2 border-yellow-600">Know Me</h2>
                 <h2 className="move p-2 rounded-lg bg-purple-200 border-2 border-yellow-600">Assess Me</h2>
                 <h2 className="move p-2 rounded-lg bg-purple-200 border-2 border-yellow-600">Hire Me</h2> */}

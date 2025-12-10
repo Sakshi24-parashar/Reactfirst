@@ -48,7 +48,7 @@ function Connect(){
     return(
         <div className="h-screen overflow-hidden">
             <div className="p-4 z-50 bg-blue-950 flex justify-between shadow-xl">
-            <h1 className="text-3xl font-bold cursor-pointer text-yellow-400 font-serif">Sakshi Parashar</h1>
+            <NavLink to='/Home'><h1 className="text-3xl font-bold cursor-pointer text-yellow-400 font-serif">Sakshi Parashar</h1></NavLink>
             <div className="flex gap-5 text-white text-lg font-semibold cursor-pointer">               
                 <NavLink to='/About' ><h2 className="hover:text-yellow-400  transition-all duration-200">About</h2></NavLink>
                 <NavLink to='/Skills'><h2 className="hover:text-yellow-400  transition-all duration-200">Skills</h2></NavLink>
